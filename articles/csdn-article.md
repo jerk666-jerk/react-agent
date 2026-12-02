@@ -265,7 +265,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 完整代码（`agent.py` + `selftest.py` + 生成上面那张图的脚本）已经放在 GitHub，MIT 协议，随意改：
 
 ```text
-https://github.com/jerk666-jerk/one
+https://github.com/jerk666-jerk/react-agent
 ```
 
 参考：ReAct 原论文 *ReAct: Synergizing Reasoning and Acting in Language Models*（arXiv:2210.03629）。
