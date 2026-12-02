@@ -34,7 +34,7 @@
 - [x] **顶部日志已换成真机输出**：正文里的 Step 1~2 文本 + `assets/run-real.png` 终端截图，都是真实跑出来的。
 - [ ] **上传两张图**：`assets/react-loop.png`（示意图）和 `assets/run-real.png`（终端截图）。CSDN 不认相对路径，必须在编辑器里重新上传。
 - [ ] **场景二日志可选补强**：跑 `python selftest.py`，把真实的 JSONDecodeError 输出贴到「场景二」里；嫌麻烦就保留现状。
-- [ ] **确认仓库可访问**：文末已填 `https://github.com/jerk666-jerk/react-agent`，push 成功、匿名能打开后再发。
+- [x] **仓库已推送**：`https://github.com/jerk666-jerk/react-agent`，匿名可访问后再发（发文前打开确认一次）。
 - [ ] 勾选 **原创**，可见范围「全部可见」。
 - [ ] 全文搜一遍：没有微信号、二维码、QQ 群、其他平台链接。CSDN 机器审对外链和联系方式很敏感。
 - [ ] 所有代码块都标了语言（`python` / `bash` / `text`），没有裸代码块。
